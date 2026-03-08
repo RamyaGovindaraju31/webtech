@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flashcard UI</title>
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            display:flex;
+            justify-content:center;
+            padding:20px;
+        }
+
+        .container{
+            width:400px;
+        }
+
+        /* Header */
+        .header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            margin-bottom:15px;
+        }
+
+        .header h2{
+            font-size:20px;
+        }
+
+        .mode-btns button{
+            padding:6px 12px;
+            border:none;
+            border-radius:20px;
+            cursor:pointer;
+            font-size:12px;
+        }
+
+        .active{
+            background:#f4c542;
+        }
+
+        .inactive{
+            background:#e0e0e0;
+        }
+
+        /* Card Box */
+        .card-box{
+            background:white;
+            padding:15px;
+            border-radius:12px;
+            border:2px solid #ccc;
+            margin-bottom:15px;
+        }
+
+        .top-controls{
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:15px;
+        }
+
+        .top-controls button{
+            padding:5px 10px;
+            border-radius:20px;
+            border:1px solid #ccc;
+            background:#fff;
+            cursor:pointer;
+            font-size:12px;
+        }
+
+        /* Flash Card */
+        .flash-card{
+            height:200px;
+            background:linear-gradient(135deg,#ff8fd8,#ff6ea8);
+            border-radius:15px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+            margin-bottom:15px;
+        }
+
+        .flash-card h3{
+            font-size:18px;
+        }
+
+        /* Buttons below card */
+        .card-buttons{
+            display:flex;
+            justify-content:center;
+            gap:10px;
+            margin-bottom:10px;
+        }
+
+        .card-buttons button{
+            padding:8px 15px;
+            border-radius:20px;
+            border:none;
+            cursor:pointer;
+            font-size:13px;
+        }
+
+        .know{
+            background:#f4c542;
+        }
+
+        .reset{
+            background:#eee;
+        }
+
+        /* Navigation */
+        .navigation{
+            display:flex;
+            justify-content:space-between;
+            font-size:13px;
+            margin-bottom:15px;
+        }
+
+        .navigation button{
+            padding:5px 12px;
+            border-radius:20px;
+            border:1px solid #ccc;
+            background:white;
+            cursor:pointer;
+        }
+
+        /* Study Statistics */
+        .stats{
+            background:white;
+            padding:15px;
+            border-radius:12px;
+            border:2px solid #ccc;
+        }
+
+        .stats h3{
+            margin-bottom:10px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:10px;
+        }
+
+        .box{
+            padding:15px;
+            border-radius:10px;
+            color:#000;
+            font-weight:bold;
+        }
+
+        .blue{ background:#b8c6ec; }
+        .green{ background:#8fdacb; }
+        .pink{ background:#f6a5c0; }
+        .purple{ background:#e8a1e8; }
+
+        .box p{
+            font-size:14px;
+        }
+
+        .box h2{
+            margin-top:5px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <h2>Flashcard</h2>
+        <div class="mode-btns">
+            <button class="active">Study Mode</button>
+            <button class="inactive">All Cards</button>
+        </div>
+    </div>
+
+    <!-- Card Box -->
+    <div class="card-box">
+
+        <div class="top-controls">
+            <button>All Categories</button>
+            <button>Shuffle</button>
+        </div>
+
+        <div class="flash-card">
+            <h3>What does HTML stand for?</h3>
+        </div>
+
+        <div class="card-buttons">
+            <button class="know">I Know This</button>
+            <button class="reset">Reset Progress</button>
+        </div>
+
+        <div class="navigation">
+            <button>Previous</button>
+            <span>Card 1 of 40</span>
+            <button>Next</button>
+        </div>
+
+    </div>
+
+    <!-- Study Statistics -->
+    <div class="stats">
+        <h3>Study Statistics</h3>
+
+        <div class="grid">
+            <div class="box blue">
+                <p>Total Cards</p>
+                <h2>40</h2>
+            </div>
+
+            <div class="box green">
+                <p>Mastered</p>
+                <h2>11</h2>
+            </div>
+
+            <div class="box pink">
+                <p>In Progress</p>
+                <h2>21</h2>
+            </div>
+
+            <div class="box purple">
+                <p>Not Started</p>
+                <h2>8</h2>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

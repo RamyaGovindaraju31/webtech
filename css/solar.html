@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+        }
+        section{
+            height: 100vh;
+            width: 100%;
+            background-color: black;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sun{
+           height: 200px;
+            width: 200px;
+            background:radial-gradient(yellow,orange,red);
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .ring1{
+            height: 250px;
+            width: 250px;
+            border: 5px solid white;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .ring2{
+            height: 300px;
+            width: 300px;
+            border: 5px solid white;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .ring3{
+            height: 350px;
+            width: 350px;
+            border: 5px solid white;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .ring4{
+            height: 400px;
+            width: 400px;
+            border: 5px solid white;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .planet1{
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background:radial-gradient(orange,blue,green,yellow);
+            animation: planet1 10s linear  infinite;
+        }
+         @keyframes planet1 {
+            100%{
+                transform: translate(20px);
+            }
+        }
+        .planet2{
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background:radial-gradient(orange,blue,green,yellow);
+        }
+        .planet3{
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background:radial-gradient(orange,blue,green,yellow);
+        }
+        .planet4{
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background:radial-gradient(orange,blue,green,yellow);
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="ring1">
+            <div class="planet1"></div>
+        </div>
+        <div class="ring2">
+            <div class="planet2"></div>
+        </div>
+        <div class="ring3">
+            <div class="planet3"></div>
+        </div>
+        <div class="ring4">
+            <div class="planet4"></div>
+        </div>
+        <div class="sun"></div>
+    </section>
+</body>
+</html>

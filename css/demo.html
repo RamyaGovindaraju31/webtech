@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+        body{
+            background:#f4f4f4;
+            display:flex;
+            justify-content:center;
+            padding:20px;
+        }
+        nav .fist{
+            height: 30px;
+            width: 30%;
+            font-size: 30px;
+            font-weight: 300px;
+        }
+        section{
+            text-align: center;
+        }
+        .first{
+            height: 600px;
+            width: 800px;
+            border: 2px solid;
+            border-radius: 20px;
+            background:#f4f4f4;
+            display:flex;
+            justify-content:center;
+            padding:20px;
+        }
+        .child{
+            height: 400px;
+            width: 700px;
+            border: 2px solid;
+            border-radius: 20px;
+            background-color: deeppink;
+            text-align: center;
+        }
+        .second{
+           height: 400px;
+            width: 800px;
+            border: 2px solid;
+            border-radius: 20px;
+            display: flex;
+            flex-wrap: wrap; 
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .second1{
+            height: 300px;
+            width: 800px;
+            display: flex;
+            flex-wrap: wrap; 
+            align-items: center;
+            justify-content: space-around;
+        }
+        .cd1{
+            height: 100px;
+            width: 300px;
+            border: 2px solid;
+            border-radius: 20px; 
+        }
+        .b1{
+            height: 100px;
+            width:30px;
+            background-color: darkkhaki;
+            border-radius: 30px;
+        }
+        button{
+           height: 100px;
+            width:30px;
+            border-radius: 30px; 
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <nav>
+            <div class="fist">Flash</div>
+            <div class="middle"></div>
+            <div class="last"></div>
+        </nav>
+        <div class="first">
+            <div class="child">
+                <h1>What does HTML stand for?</h1>
+                <p>click to reveal answer</p>
+            </div>
+            <button class="b1">i know this</button>
+            <button>Reset progress</button>
+        </div>
+        <div class="second">
+            <h1>Study statistics</h1>
+            <div class="second1">
+                <div class="cd1"></div>
+                <div class="cd1"></div>
+                <div class="cd1"></div>
+                <div class="cd1"></div>
+            </div>
+        </div>
+        
+    </section>
+</body>
+</html>

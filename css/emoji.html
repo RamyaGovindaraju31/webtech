@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            height: 400px;
+            width: 500px;
+            border: 5px solid purple;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+        }
+        aside{
+            font-size: 40px;
+            position: relative;
+            animation: task1 10sec infinite;
+        }
+        aside:first-child{
+            animation-timing-function: ease;
+        }
+        aside:nth-child(2){
+            animation-timing-function: ease-in;
+        }
+        aside:nth-child(3){
+            animation-timing-function: ease-in;
+        }
+        aside:last-child{
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes task1 {
+            0%{
+                left:0;
+            }
+            100%{
+                left:80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <aside>😂easy</aside>
+        <aside>😍liner</aside>
+        <aside>😎ease-in</aside>
+        <aside>😉ease-out</aside>
+        <aside>🙃ease-in-out</aside>
+    </section>
+</body>
+</html>

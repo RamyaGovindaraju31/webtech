@@ -1,0 +1,29 @@
+p{
+    font-size: 50px;
+    color:blueviolet;
+}
+div{
+    background-color: black;
+    color: white;
+    font-size:30px;
+    margin:2px;
+    border-radius:10px;
+    padding: 10px;
+}
+body{
+    background-color: antiquewhite;
+}
+img{
+    border-radius:250px;
+}
+table{
+    background-color: azure;
+}
+th{
+    color:red;
+    font-size:30px;
+}
+td{
+    font-size: 25px;
+    color:green;
+}

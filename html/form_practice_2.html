@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+</head>
+
+<body style="background-color:#00eaea; font-family:Arial;">
+
+<h2 align="center">Admission Form</h2>
+
+<form>
+<fieldset>
+<legend><b>Personal Information</b></legend>
+
+<table cellpadding="5" width="100%">
+<tr>
+    <td>Registration No:</td>
+    <td><input type="text" placeholder="Enter registration no"></td>
+    <td>Student Name:</td>
+    <td><input type="text" placeholder="Enter name"></td>
+</tr>
+
+<tr>
+    <td>Father Name:</td>
+    <td><input type="text" placeholder="Father name"></td>
+    <td>E-mail ID:</td>
+    <td><input type="email" placeholder="Enter email"></td>
+</tr>
+
+<tr>
+    <td>Mother Name:</td>
+    <td><input type="text" placeholder="Mother name"></td>
+    <td>Date of Birth:</td>
+    <td><input type="date"></td>
+</tr>
+
+<tr>
+    <td>Aadhar Number:</td>
+    <td><input type="text" placeholder="Aadhar number"></td>
+    <td>Mobile Number:</td>
+    <td><input type="tel" placeholder="Enter number"></td>
+</tr>
+
+<tr>
+    <td>Select Gender:</td>
+    <td colspan="3">
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+    </td>
+</tr>
+</table>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend><b>Education Qualification</b></legend>
+
+<table border="1" cellpadding="5" width="100%">
+<tr>
+    <th>Select Board</th>
+    <th>Total Number</th>
+    <th>Obtain Number</th>
+    <th>Percentage</th>
+</tr>
+
+<tr>
+    <td>
+        High School:
+        <select>
+            <option>Select Board</option>
+            <option>CBSE</option>
+            <option>State</option>
+        </select>
+    </td>
+    <td><input type="number"></td>
+    <td><input type="number"></td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>
+        Intermediate:
+        <select>
+            <option>Select Board</option>
+            <option>PUC</option>
+            <option>State</option>
+        </select>
+    </td>
+    <td><input type="number"></td>
+    <td><input type="number"></td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>
+        Graduation:
+        <select>
+            <option>Select Board</option>
+            <option>University</option>
+        </select>
+    </td>
+    <td><input type="number"></td>
+    <td><input type="number"></td>
+    <td><input type="text"></td>
+</tr>
+</table>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend><b>Course Applied</b></legend>
+
+Select course type:
+<select>
+    <option>Select course</option>
+    <option>Under Graduate</option>
+    <option>Post Graduate</option>
+</select>
+
+<br><br>
+
+Choose Under Graduate subject:
+<input type="radio" name="ug"> BCA
+<input type="radio" name="ug"> BA
+<input type="radio" name="ug"> B.Com
+<input type="radio" name="ug"> BBA
+<input type="radio" name="ug"> B.Sc
+
+<br><br>
+
+Choose Post Graduate subject:
+<input type="radio" name="pg"> MCA
+<input type="radio" name="pg"> M.Sc
+<input type="radio" name="pg"> MBA
+<input type="radio" name="pg"> M.Com
+
+</fieldset>
+
+<br>
+
+<input type="checkbox">
+I hereby declare that the given above is true and correct to the best of my knowledge and belief.
+
+<br><br>
+
+<center>
+    <input type="submit" value="Register"
+           style="background-color:green;color:white;border:none;padding:8px 20px;">
+    &nbsp;
+    <input type="reset" value="Clear"
+           style="background-color:red;color:white;border:none;padding:8px 20px;">
+</center>
+
+</form>
+
+</body>
+</html>

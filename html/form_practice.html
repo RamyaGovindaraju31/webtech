@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <!--application form-->
+    <form action=""></form>
+    <fieldset>
+        <!--connection established using for and id tag-->
+        <label for="un">Name:</label>
+        <input type="text" id="un" name="un" placeholder="enter Username" required>
+        <br><br>
+        <label for="pd">Password:</label>
+        <input type="password" name="pd" id="pd" placeholder="enter password">
+        <br><br>
+        <label for="em">Email:</label>
+        <input type="email" name="em" id="em" placeholder="enter email id" required>
+        <br><br>
+        <label for="dob">Date Of Birth:</label>
+        <input type="datetime-local" id="dob" placeholder="enter dob" name="dob">
+        <br><br>
+        <label for="gr">Gender</label>
+        <input type="radio" name="gr" id="gr" value="male">male
+        <input type="radio" name="gr" id="gr" male="female">female
+        <input type="radio" name="gr" id="gr" male="other">other
+        <br><br>
+        <label for="skill">Select Skills:</label>
+        <input type="checkbox" id="skill" name="skill" value="python fullstack">python fullstack        
+        <input type="checkbox" id="skill" name="skill" value="java fullstack">java fullstack        
+        <input type="checkbox" id="skill" name="skill" value="mern stack">mern stack        
+        <input type="checkbox" id="skill" name="skill" value="Rect js" checked>Rect js
+        <br><br>
+        <label for="ad">Home Address:</label>
+        <textarea name="ad" id="ad" rows="5" cols="30" placeholder="enter address"></textarea>
+        <br><br>
+        <label for="state">State:</label>
+        <select name="" id="">
+            <option value="">--select state--</option>
+            <option value="karnataka">karnataka</option>
+            <option value="telangana">telangana</option>
+            <option value="kerala">kerala</option>
+            <option value="arunachal">arunachal</option>
+        </select>
+        <br><br>
+        <label for="bh">Qspider branch</label>
+        <input type="text" id="bh" name="bh" value="Qspider mysore">
+        <br><br>
+        <label for="im">upload your resume</label>
+        <input type="file" id="im" name="im" value="chose file">
+        <br><br>
+        <label for="col">Select color</label>
+        <input type="color" value="black">
+        <br><br>
+        <label for="rg">Select Range</label>
+        <input type="range">
+        <br><br>
+        <label for="ui">Upload image</label>
+        <input type="file">
+        <br><br>
+        <label for="url">Enter github url</label>
+        <input type="url" placeholder="enter github url">
+        <br><br>
+        <label for="week">Select week</label>
+        <input type="date" value="week --,----">
+        <br><br>
+        <label for="month">Select month</label>
+        <input type="date" value="----------,----">
+        <br><br>
+        <button>submit</button> 
+        <button>Reset</button>     
+    </fieldset>
+    <br><br><br><br>
+    <!--biodata form-->
+    <h1>Biodata Form</h1>
+    <form action="">
+        <fieldset>
+            <table border="2" cellspacing="2" cellpadding="10">
+        <tr>
+            <td>
+                <label for="name">Name:</label>
+            </td>
+            <td>
+                <input type="text" placeholder="enter your name">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="age">age:</label>
+            </td>
+            <td>
+                <input type="age" placeholder="">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="gr">sex:</label>
+            </td>
+            <td>
+                <input type="radio" name="gr" id="gr" value="male">male
+                <br>
+                <input type="radio" name="gr" id="gr" male="female">female
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="ad">Address:</label>
+            </td>
+            <td>
+                <textarea name="ad" id="ad" rows="5" cols="50" placeholder="enter address"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="em">email:</label>
+            </td>
+            <td>
+                <input type="email" placeholder="insert yout email">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="dob">Date of Birth</label>
+            </td>
+            <td>
+                <input type="date">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="ht">height:</label>
+            </td>
+            <td>
+                <input type="range" min="100" max="200" value="150">150cm
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="tl">Tel</label>
+            </td>
+            <td>
+                <input type="tel" name="tl" id="tl" placeholder="+60##-######">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="col">my favorite color</label>
+            </td>
+            <td>
+                <input type="color" value="black">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="fb">Fb/TW/IG<label>
+            </td>
+            <td>
+                <input type="text" placeholder="enter the url">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="fc">my face photo</label>
+            </td>
+            <td>
+                <input type="file" id="fc">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="un">my university</label>
+            </td>
+            <td>
+                <select name="" id="">
+                    <option value="se">--select university</option>
+                    <option value="vtu">vtu</option>
+                    <option value="mysore university">mysore university</option>
+                    <option value="iit">iit</option>
+                </select>
+            </td>
+        </tr>
+        </table>
+        </fieldset>
+    </form>
+    <br>
+    <button>submit biodata</button>
+    <button>reset</button>
+</body>
+</html>

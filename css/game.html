@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 400px;
+            width: 400px;
+            border: 2px solid;
+            position: relative;
+        }
+        div aside{
+            height: 100px;
+            width: 100px;
+            border: 2px solid;
+            background-color: brown;
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: task2 5s linear 1s infinite;
+        }
+        @keyframes task1 {
+            0%{
+                left: 0;
+                top:0;
+                background-color: aqua;
+            }
+            25%{
+                top: 0;
+                left: 300px;
+                background-color: cadetblue;
+                border-radius: 50px;
+            }
+            50%{
+                left: 300px;
+                right: 0;
+                background-color: chocolate;
+            }
+            75%{
+                left:0;
+                top:0;
+                background-color: darksalmon;
+                border-radius: 50px;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <aside></aside>
+    </div>
+</body>
+</html>

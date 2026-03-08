@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .sky{
+            height: 100vh;
+            width: 100%;
+            background-color: skyblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            animation: sky 10s linear infinite;
+            overflow: hidden;
+        }
+        @keyframes sky {
+            50%{
+                background-color: black;
+            }
+        }
+        .son,.moon{
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            position: absolute;
+        }
+        @keyframes sun {
+            
+        }
+        .son{
+            background-color: goldenrod;
+            
+        }
+        .moon{
+            background-color:aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="sky">
+        <aside class="sun"></aside>
+        <aside class="moon"></aside>
+    </div>
+</body>
+</html>

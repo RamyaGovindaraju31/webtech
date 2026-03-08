@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony Navbar</title>
+    <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    header{
+        height: 60px;
+        width: 100%;
+        background-color: black;
+        color: white;
+        font-size: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 40px;
+    }
+    nav{
+        height: 70px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 40px;
+        background-color: white;
+    }
+    .logo img{
+        height: 40px;
+        width:30%;
+    }
+    nav ol{
+        width: 50%;
+        display: flex;
+        list-style: none;
+        gap: 25px;
+        font-weight: 500;
+    }
+    .right{
+        width: 15%;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    button{
+        height: 30px;
+        width: 90px;
+        padding: 8px 18px;
+        border: 1px solid blue;
+        background-color: blue;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+
+    .search{
+        width: 5%;
+        font-size: 40px;
+        cursor: pointer;
+    }
+
+</style>
+</head>
+    <body>
+    <header>SONY</header>
+    <nav>
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeFejgGKbTf4Z6bbmx86-C12wvsOX6-7QEIaZi4VboPoN-SUbOzMdiTnVNEokIufWqE_I&usqp=CAU">
+        </div>
+        <ol>
+            <li>Games</li>
+            <li>PS5</li>
+            <li>PS4</li>
+            <li>PS Plus</li>
+            <li>Accessories</li>
+            <li>News</li>
+            <li>Store</li>
+            <li>Support</li>
+        </ol>
+        <div class="right">
+            <button>Sign In</button>
+            <div class="search">🔍</div>
+        </div>
+    </nav>
+</body>
+</html>
